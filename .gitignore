@@ -51,3 +51,4 @@ android/key.properties
 /release/
 /.claude/
 /.trace/
+/android/.kotlin/
